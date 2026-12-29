@@ -12,6 +12,7 @@ before that i cofounded [kurt](https://www.play-kurt.com), an app for finding a 
 ### lately
 
 <!-- lately:start -->
+- 🎥 [jobs are cooked 💀](https://www.youtube.com/shorts/QEgLbt2enno) · dec 29, 2026
 - ✍️ [meet viby: your ai marketing team in imessage](https://www.vibiz.ai/blog/ai-marketing-assistant-imessage) · nov 12, 2026
 - ✍️ [ai marketing statistics 2026: 3,015 small businesses](https://www.vibiz.ai/blog/small-business-ai-marketing-statistics) · oct 21, 2026
 - ✍️ [we're changing vibiz pricing. here's what and why.](https://www.vibiz.ai/blog/pricing-update-2026) · sep 29, 2026
